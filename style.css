@@ -579,8 +579,13 @@ footer {
     margin-bottom: 5px;
 }
 
-.copyright {
-    color: #64748b;
+.visit-counter {
+    margin-top: 10px;
+}
+
+.visit-counter img {
+    height: 20px;
+    border-radius: 4px;
 }
 
 .back-to-top {
