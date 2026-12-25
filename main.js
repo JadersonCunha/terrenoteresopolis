@@ -1,8 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
     const imageList = [
+        'img_3.jpeg',
         'img_1.jpeg',
         'img_2.jpeg',
-        'img_3.jpeg',
         'localização.jpeg',
         'localização_2.jpeg',
         'Map.jpeg'
